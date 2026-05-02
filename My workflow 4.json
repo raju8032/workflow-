@@ -1,0 +1,61 @@
+{
+  "name": "My workflow 4",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "18c5cb7c-1d0f-4f3d-a380-09e8f8a36aa3",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "operation": "addLabels"
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        208,
+        0
+      ],
+      "id": "54d5a246-6269-4dca-95ce-4f037543fb75",
+      "name": "Add label to message",
+      "webhookId": "f029e828-9179-48d6-bab6-54caa0933d2a",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "099OVbbOb5aLmDhC",
+          "name": "Gmail account 4"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Add label to message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "40913fa337de8fe007489e0fb6381de23e12fa55fab27c7c0c1c183bedadc171"
+  },
+  "id": "1AS2CXUiLZBqUnELyWEEl",
+  "tags": []
+}
